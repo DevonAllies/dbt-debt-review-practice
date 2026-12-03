@@ -1,0 +1,7 @@
+debt_review:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: debt_review.duckdb
+      threads: 1

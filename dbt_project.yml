@@ -1,0 +1,13 @@
+name: debt_review
+version: "1.0.0"
+profile: debt_review
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+
+models:
+  debt_review:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
